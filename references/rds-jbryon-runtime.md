@@ -12,7 +12,7 @@ RDS-JBryon is the single-user store for 乔炳源. Skills call the registered MC
 
 ### Profile and project ownership
 
-- Algorithm learning uses `knowledge/algorithm-learning/学习快照.json`.
+- Algorithm learning uses `project/algorithm-learning/学习快照.json`.
 - Java resume knowledge uses `knowledge/java/resume-interview/学习快照.json`; the original resume file is not uploaded by default.
 - Study planning uses `knowledge/study-planning/规划快照.json`.
 - Project learning, project mock interviews, and their reviews share `project/<project-name>/学习快照.json`.

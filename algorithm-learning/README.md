@@ -12,7 +12,7 @@
 
 ## 长期学习快照
 
-每次学习完成后，只根据明确证据向 JSON 快照追加记录。明确完成、错误、未掌握或主动打卡会保留；证据不足时用中性的 `consulted`，不臆测弱点。跨会话链路通过 `rds` MCP 读取与更新 `knowledge/algorithm-learning/学习快照.json`。
+每次学习完成后，只根据明确证据向 JSON 快照追加记录。明确完成、错误、未掌握或主动打卡会保留；证据不足时用中性的 `consulted`，不臆测弱点。跨会话链路通过 `rds` MCP 读取与更新 `project/algorithm-learning/学习快照.json`。
 
 ```mermaid
 sequenceDiagram

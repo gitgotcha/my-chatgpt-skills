@@ -1,6 +1,6 @@
 # 每日算法练习
 
-按 [RDS-JBryon 运行契约](../../references/rds-jbryon-runtime.md) 从 `knowledge/algorithm-learning/学习快照.json` 读取历史题目和进度。
+按 [RDS-JBryon 运行契约](../../references/rds-jbryon-runtime.md) 从 `project/algorithm-learning/学习快照.json` 读取历史题目和进度。
 
 1. 快照缺失、分页不完整或读取失败时说明未读取到完整历史，不编造掌握度。
 2. 检查当日题单；已存在则原样使用，首次题单不可变。

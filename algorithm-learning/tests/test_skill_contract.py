@@ -22,7 +22,7 @@ class AlgorithmLearningSkillContractTests(unittest.TestCase):
     def test_skill_uses_readable_rds_snapshot_routes(self):
         skill = self.read(ROOT / "SKILL.md")
         self.assertIn("rds", skill)
-        self.assertIn("knowledge/algorithm-learning/学习快照.json", skill)
+        self.assertIn("project/algorithm-learning/学习快照.json", skill)
         self.assertIn("algorithm-profile-contract.md", skill)
         self.assertNotIn("submit_event", skill)
         self.assertNotIn("user.resolve", skill)
@@ -34,6 +34,8 @@ class AlgorithmLearningSkillContractTests(unittest.TestCase):
             "algorithm-learning-snapshot/1",
             '"records"',
             '"dailyPlans"',
+            "item_set",
+            "item_remove",
             "consulted",
             "不得臆测弱点",
             "RDS-JBryon",
@@ -46,7 +48,7 @@ class AlgorithmLearningSkillContractTests(unittest.TestCase):
 
     def test_daily_protocol_preserves_plans_and_reads_the_snapshot(self):
         protocol = self.read(REFERENCES / "algorithm-daily-protocol.md")
-        for required in ("knowledge/algorithm-learning/学习快照.json", "未完成题", "3–5", "7 天内", "不覆盖"):
+        for required in ("project/algorithm-learning/学习快照.json", "未完成题", "3–5", "7 天内", "不覆盖"):
             with self.subTest(required=required):
                 self.assertIn(required, protocol)
         self.assertNotIn("D1 Outbox", protocol)

@@ -32,7 +32,7 @@ description: "Coach users through LeetCode Hot 100 and comparable algorithm prob
 
 学习快照字段与证据边界见 [references/algorithm-profile-contract.md](references/algorithm-profile-contract.md)。
 
-所有持久化遵守 [RDS-JBryon 运行契约](../references/rds-jbryon-runtime.md)，唯一工具是 `rds`。按 `knowledge/algorithm-learning/学习快照.json` 读取与追加事实；不解析账户身份、不向用户索取内部标识。新目录先展示完整路径并确认，用户明确要求该路径时无需重复询问。
+所有持久化遵守 [RDS-JBryon 运行契约](../references/rds-jbryon-runtime.md)，唯一工具是 `rds`。按 `project/algorithm-learning/学习快照.json` 读取与追加事实；不解析账户身份、不向用户索取内部标识。新目录先展示完整路径并确认，用户明确要求该路径时无需重复询问。
 
 ### 学习记录
 答疑后仅记录有证据的学习事实。快照保留题目、用户明确表达的错误/完成情况和时间；没有掌握度证据时记为中性的 `consulted`，不要推断弱点或评分。读取当前 revision 后用最小 patch 追加，保存状态按 RDS-JBryon 实际请求状态报告。
